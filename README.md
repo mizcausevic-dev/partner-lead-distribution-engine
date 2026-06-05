@@ -1,8 +1,9 @@
 # Partner Lead Distribution Engine
 
-> **TypeScript portfolio project** demonstrating partner lead routing, SLA-aware distribution, attribution confidence, and territory-governed channel operations for enterprise revenue systems.
+> **Kinetic Gain revenue-operations surface** for partner lead routing, SLA-aware distribution, attribution confidence, and territory-governed channel operations.
 
-**Recruiter takeaway:** *"This person understands channel operations and partner lead flow as operational decision systems, not just assignment tables."*
+- Live: `https://mizcausevic-dev.github.io/partner-lead-distribution-engine/`
+- Repo: `https://github.com/mizcausevic-dev/partner-lead-distribution-engine`
 
 ---
 
@@ -23,7 +24,7 @@
 
 Partner Lead Distribution Engine models the kind of internal system partnerships, channel teams, sales operations, and revenue operations use to route inbound opportunities to the right partners without breaking SLA expectations or channel rules. Instead of assigning leads mechanically, the API evaluates geography, industry fit, product-line specialization, available capacity, and attribution context to determine whether a lead should be routed, manually reviewed, or escalated.
 
-The result is a recruiter-facing backend project that feels like a realistic revenue operations engine rather than a generic lead router.
+The result is a revenue-operations engine that shows whether partner lead flow is routed, reviewed, or escalated with enough proof to protect SLA commitments and channel attribution.
 
 ---
 
@@ -172,6 +173,8 @@ Visit:
 
 ```bash
 npm test
+npm run build
+npm run prerender
 ```
 
 ---
@@ -206,7 +209,7 @@ npm test
 ![Zod](https://img.shields.io/badge/Validation-Zod-20232A?style=for-the-badge&logo=typescript&logoColor=white&labelColor=111827&color=8B5CF6)
 ![Helmet](https://img.shields.io/badge/Security-Helmet-20232A?style=for-the-badge&logo=shield&logoColor=white&labelColor=111827&color=EC4899)
 ![Supertest](https://img.shields.io/badge/Testing-Supertest-20232A?style=for-the-badge&logo=checkmarx&logoColor=white&labelColor=111827&color=84CC16)
-![License](https://img.shields.io/badge/License-MIT-20232A?style=for-the-badge&logo=open-source-initiative&logoColor=white&labelColor=111827&color=A3E635)
+![License](https://img.shields.io/badge/License-AGPL--3.0-20232A?style=for-the-badge&logo=open-source-initiative&logoColor=white&labelColor=111827&color=A3E635)
 
 ### Portfolio Links
 

@@ -1,14 +1,16 @@
 {
   "name": "partner-lead-distribution-engine",
-  "version": "1.0.0",
-  "description": "Recruiter-ready TypeScript service for partner lead routing, attribution-aware distribution, and SLA-conscious channel operations.",
+  "version": "1.1.0",
+  "description": "Kinetic Gain partner lead distribution engine for channel routing, capacity posture, SLA pressure, and attribution-aware revenue operations.",
   "type": "module",
   "main": "dist/server.js",
   "scripts": {
     "dev": "tsx watch src/server.ts",
     "build": "tsc -p tsconfig.json",
     "start": "node dist/server.js",
-    "test": "node --test --import tsx tests/api.test.ts"
+    "test": "node --test --import tsx tests/api.test.ts",
+    "prerender": "tsx scripts/prerender.ts",
+    "verify": "npm run test && npm run build && npm run prerender"
   },
   "keywords": [
     "typescript",
@@ -21,7 +23,8 @@
     "portfolio"
   ],
   "author": "mizcausevic-dev",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
+  "homepage": "https://mizcausevic-dev.github.io/partner-lead-distribution-engine/",
   "engines": {
     "node": ">=20"
   },

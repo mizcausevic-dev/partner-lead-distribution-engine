@@ -3,6 +3,7 @@ dist/
 .env
 .DS_Store
 coverage/
+site/
 *.log
 partner-lead-dev.pid
 screenshots/*.html
